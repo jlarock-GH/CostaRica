@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Playa Samara and Carillo Guide</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header class="mini-header">
+        <a href="../index.html" style="color:white; margin-right:20px; text-decoration:none;">← Map</a>
+        <h1>Playa Samara and Carillo</h1>
+    </header>
+
+<p style="margin-left:10%;margin-right:10%;">Just north of Tamarindo you have Playa Grande - they are just separated by one inlet where apparently crocodiles live but we saw a number of people crossing anyway (!)  Grande is WAY less crowded than Tamarindo and there is definitely a more laid back vibe (though you have less of the amenities like restaurants).  But, it is definitely a more relaxed vibe than what you will get in bigger cities.  
+
+It is a huge beach that take almost an hour to walk from end-to-end.  You can definitely enjoy surfing here and swimming is also OK.</p>
+
+    <div class="content-container">
+
+    
+<div class="media-row">
+            <div class="media-thumbnail" onclick="openLightbox('../assets/grande/Grande_Description.mov', 'vid')">
+                <div class="vid-icon">▶</div>
+                <img src="../assets/grande/IMG_2049.jpg" alt="Grande Beach">
+            </div>
+            <div class="media-text">
+                <h3>Playa Grande Overview 1</h3>
+                <p>A look around the beach and some commentary</p>
+            </div>
+        </div>
+
+
+
+    <div class="media-row">
+            <div class="media-thumbnail" onclick="openLightbox('../assets/grande/BigBeach.jpg', 'img')">
+                <img src="../assets/grande/BigBeach.jpg" alt="White Sand Beach">
+            </div>
+            <div class="media-text">
+                <h3>A huge beach</h3>
+                <p>Playa Samara stretches out for miles and is a great place for old and young alike.  This is another beautfiul sunset</p>
+            </div>
+        </div>
+
+
+     <div class="media-row">
+            <div class="media-thumbnail" onclick="openLightbox('../assets/grande/GrandeSunset.jpg', 'img')">
+                <img src="../assets/grande/GrandeSunset.jpg" alt="sunset">
+            </div>
+            <div class="media-text">
+                <h3>Sunset</h3>
+                <p>Playa Samara is definitely less crowded than other big beaches and again provides wonderful sunsets</p>
+            </div>
+        </div>
+
+     
+     <div class="media-row">
+            <div class="media-thumbnail" onclick="openLightbox('../assets/grande/Sunset2.jpg', 'img')">
+                <img src="../assets/grande/Sunset2.jpg" alt="sunset">
+            </div>
+            <div class="media-text">
+                <h3>Sunset</h3>
+                <p>Another great sunset shot</p>
+            </div>
+        </div>
+
+
+
+<div class="media-row">
+            <div class="media-thumbnail" onclick="openLightbox('../assets/grande/GrandeTurtles1.mov', 'vid')">
+                <div class="vid-icon">▶</div>
+                <img src="../assets/grande/IMG_2049.jpg" alt="Grande Beach">
+            </div>
+            <div class="media-text">
+                <h3>Night Turtle Watching</h3>
+                <p>Since Grande is also a nature reserve you can watch nesting turtles at night</p>
+            </div>
+        </div>
+
+
+<div class="media-row">
+            <div class="media-thumbnail" onclick="openLightbox('../assets/grande/TurtleDig.mov', 'vid')">
+                <div class="vid-icon">▶</div>
+                <img src="../assets/grande/IMG_2049.jpg" alt="Grande Beach">
+            </div>
+            <div class="media-text">
+                <h3>Night Turtle Watching</h3>
+                <p>Turtle diggning their huge nest</p>
+            </div>
+        </div>
+
+
+
+
+    </div>
+
+    <div id="lightbox" class="lightbox" onclick="this.classList.remove('active')">
+        <div id="lb-content"></div>
+    </div>
+
+    <script>
+        function openLightbox(src, type) {
+            const lb = document.getElementById('lightbox');
+            const cont = document.getElementById('lb-content');
+            lb.classList.add('active');
+            cont.innerHTML = type === 'img' ? 
+                `<img src="${src}">` : 
+                `<video src="${src}" controls autoplay style="width:800px"></video>`;
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>City Guide | Pura Vida Discovery</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <nav class="top-nav">
+        <a href="../index.html" class="back-btn">← Back to Map</a>
+        <div id="nav-city-name" class="logo">Loading...</div>
+    </nav>
+
+    <header id="city-header" class="city-header">
+        <div class="overlay"></div>
+        <h1 id="city-title">...</h1>
+    </header>
+
+    <main class="city-content">
+        <section class="description-card">
+            <p id="city-description">Gathering details...</p>
+        </section>
+
+        <section class="gallery-section">
+            <h3>Gallery</h3>
+            <div id="auto-gallery" class="thumbnail-grid">
+                </div>
+        </section>
+    </main>
+
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <span class="close-btn">&times;</span>
+        <div id="lightbox-content" class="lightbox-content"></div>
+    </div>
+
+    <script src="../script.js"></script>
+    <script>
+        // Tell the script which city to load based on the filename
+        const cityName = window.location.pathname.split('/').pop().replace('.html', '');
+        window.onload = () => loadCityData(cityName);
+    </script>
+</body>
+</html>

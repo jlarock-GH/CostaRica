@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Potrero</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header class="mini-header">
+        <a href="../index.html" style="color:white; margin-right:20px; text-decoration:none;">← Map</a>
+        <h1>Potrero</h1>
+    </header>
+
+<p style="margin-left:10%;margin-right:10%;">Our most favorite city in Costa RIca.  Small town feel but lots of resturants.  Great locals who are super friendy.  Close to great beaches and awesome sunsets and great walks.</p>
+
+    <div class="content-container">
+
+    
+<div class="media-row">
+            <div class="media-thumbnail" onclick="openLightbox('../assets/potrero/Potrerosunsetwavesartistic.mov', 'vid')">
+                <div class="vid-icon">▶</div>
+                <img src="../assets/potrero/Sunset3.jpg" alt="Samara Beach">
+            </div>
+            <div class="media-text">
+                <h3>Potrero Sunset</h3>
+                <p>Great sunset</p>
+            </div>
+        </div>
+
+
+
+    <div class="media-row">
+            <div class="media-thumbnail" onclick="openLightbox('../assets/potrero/WideView.jpg', 'img')">
+                <img src="../assets/potrero/WideView.jpg" alt="White Sand Beach">
+            </div>
+            <div class="media-text">
+                <h3>Wideview of the beach</h3>
+                <p>A wide screen view of the whole beach</p>
+            </div>
+        </div>
+
+
+
+   <div class="media-row">
+            <div class="media-thumbnail" onclick="openLightbox('../assets/potrero/Sunset1.jpg', 'img')">
+                <img src="../assets/potrero/Sunset1.jpg" alt="White Sand Beach">
+            </div>
+            <div class="media-text">
+                <h3>Sunset view</h3>
+                <p>The view from our beach condo</p>
+            </div>
+        </div>
+
+     
+<div class="media-row">
+            <div class="media-thumbnail" onclick="openLightbox('../assets/potrero/IMG_2136.jpg', 'img')">
+                <img src="../assets/potrero/IMG_2136.jpg" alt="White Sand Beach">
+            </div>
+            <div class="media-text">
+                <h3>Sunset view</h3>
+                <p>Waves at sunset</p>
+            </div>
+        </div>
+
+
+<div class="media-row">
+            <div class="media-thumbnail" onclick="openLightbox('../assets/potrero/pOTREROSUNSETCLOUDS.mov', 'vid')">
+                <div class="vid-icon">▶</div>
+                <img src="../assets/potrero/Sunset2.jpg" alt="Samara Beach">
+            </div>
+            <div class="media-text">
+                <h3>Potrero Sunset</h3>
+                <p>Watching the clouds move</p>
+            </div>
+        </div>
+
+
+<div class="media-row">
+            <div class="media-thumbnail" onclick="openLightbox('../assets/potrero/Scarysnake.jpg', 'img')">
+                <img src="../assets/potrero/Scarysnake.jpg" alt="White Sand Beach">
+            </div>
+            <div class="media-text">
+                <h3>Snakes on a beach</h3>
+                <p>These are actually wicked poisoness!  Found on beach near the boats at the far end of the beach (only seen once in 3 years)</p>
+            </div>
+        </div>
+
+
+
+    </div>
+
+    <div id="lightbox" class="lightbox" onclick="this.classList.remove('active')">
+        <div id="lb-content"></div>
+    </div>
+
+    <script>
+        function openLightbox(src, type) {
+            const lb = document.getElementById('lightbox');
+            const cont = document.getElementById('lb-content');
+            lb.classList.add('active');
+            cont.innerHTML = type === 'img' ? 
+                `<img src="${src}">` : 
+                `<video src="${src}" controls autoplay style="width:800px"></video>`;
+        }
+    </script>
+</body>
+</html>

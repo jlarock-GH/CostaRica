@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Jaco and Playa Blanca</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header class="mini-header">
+        <a href="../index.html" style="color:white; margin-right:20px; text-decoration:none;">← Map</a>
+        <h1>Jaco and Playa Blanca</h1>
+    </header>
+
+<p style="margin-left:10%;margin-right:10%;">Jaco is a big city on the west coast of the main peninsula.  It has good surfing - stay on the south side for beginners - and if you are a really young person, looking for nightlife, gambling, partying and other seedy pursuits, you probably want to spend some time here.
+
+That being said, it can be fairly family friendly during the day and there are a variety of stay options in the city.  There are markets, fresh fruit and good places to eat.
+
+We also stayed north of the city in Playa Blanca - there are some shots of that
+</p>
+
+    <div class="content-container">
+
+    
+<div class="media-row">
+            <div class="media-thumbnail" onclick="openLightbox('../assets/jaco/JacoSurf3.mov', 'vid')">
+                <div class="vid-icon">▶</div>
+                <img src="../assets/jaco/IMG_6648.jpg" alt="Grande Beach">
+            </div>
+            <div class="media-text">
+                <h3>Surfing</h3>
+                <p>Jaco is a good beach for beginner surfers, with different variety of waves depending on where you launch</p>
+            </div>
+        </div>
+
+
+
+    <div class="media-row">
+            <div class="media-thumbnail" onclick="openLightbox('../assets/jaco/Jacosunset.jpg', 'img')">
+                <img src="../assets/jaco/Jacosunset.jpg" alt="Night beach">
+            </div>
+            <div class="media-text">
+                <h3>Jaco Sunset</h3>
+                <p>Jaco beach isn't the best for swimming in all locations but you can find good spots on the beach.  But it is great for surfing</p>
+            </div>
+        </div>
+
+
+  <div class="media-row">
+            <div class="media-thumbnail" onclick="openLightbox('../assets/jaco/Monkeyvideo.mov', 'vid')">
+                <div class="vid-icon">▶</div>
+                <img src="../assets/jaco/Monkeys.jpg" alt="Monkey at Blanca">
+            </div>
+            <div class="media-text">
+                <h3>Monkeys</h3>
+                <p>North of Jaco on Playa Blanca, we found lots of wildlife, like these monkeys</p>
+            </div>
+        </div>
+
+  <div class="media-row">
+            <div class="media-thumbnail" onclick="openLightbox('../assets/jaco/NorthofJacoview.mov', 'vid')">
+                <div class="vid-icon">▶</div>
+                <img src="../assets/jaco/Northbeach.jpg" alt="Blanca view">
+            </div>
+            <div class="media-text">
+                <h3>Playa Blanca view</h3>
+                <p>North of Jaco on Playa Blanca, wwe stayed at a resort that had a great view</p>
+            </div>
+        </div>
+
+    </div>
+
+    <div id="lightbox" class="lightbox" onclick="this.classList.remove('active')">
+        <div id="lb-content"></div>
+    </div>
+
+    <script>
+        function openLightbox(src, type) {
+            const lb = document.getElementById('lightbox');
+            const cont = document.getElementById('lb-content');
+            lb.classList.add('active');
+            cont.innerHTML = type === 'img' ? 
+                `<img src="${src}">` : 
+                `<video src="${src}" controls autoplay style="width:800px"></video>`;
+        }
+    </script>
+</body>
+</html>

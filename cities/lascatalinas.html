@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Las Catalinas Guide</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header class="mini-header">
+        <a href="../index.html" style="color:white; margin-right:20px; text-decoration:none;">← Map</a>
+        <h1>Las Catalinas</h1>
+    </header>
+
+
+<p style="margin-left:10%;margin-right:10%;">Playa Flamingo is more a whiter sand beach with clearer water more than other CR beaches.  You can always find space and the body surfing is pretty good</p>
+
+    <div class="content-container">
+
+
+        <div class="media-row">
+            <div class="media-thumbnail" onclick="openLightbox('../assets/lascatalinas/Beachentrance.jpg', 'img')">
+                <img src="../assets/lascatalinas/Beachentrance.jpg" alt="South Beach">
+            </div>
+            <div class="media-text">
+                <h3>Entry to Catalinas beach </h3>
+                <p>Near restaurants and with some toys and hammocks to hang out in </p>
+            </div>
+        </div>
+
+
+
+
+        <div class="media-row">
+            <div class="media-thumbnail" onclick="openLightbox('../assets/lascatalinas/IMG_2206.MOV', 'mov')">
+                <img src="../assets/lascatalinas/IMG_1440.jpg" alt="North Beach">
+            </div>
+            <div class="media-text">
+                <h3>Las Catalinas restaurant</h3>
+                <p>Greate and awesome views and atmosphere to enjoy a sunset</p>
+            </div>
+        </div>
+
+  
+        <div class="media-row">
+            <div class="media-thumbnail" onclick="openLightbox('../assets/lascatalinas/Backview.jpg', 'img')">
+                <img src="../assets/lascatalinas/Backview.jpg" alt="South Beach">
+            </div>
+            <div class="media-text">
+                <h3>Las Catalinas view from a more north beach</h3>
+                <p>Looking back on Las Catalinas and its European inspired architectures </p>
+            </div>
+        </div>
+
+    
+        <div class="media-row">
+            <div class="media-thumbnail" onclick="openLightbox('../assets/lascatalinas/WalkingtrailtoNorth.jpg', 'img')">
+                <img src="../assets/lascatalinas/WalkingtrailtoNorth.jpg" alt="White Sand Beach">
+            </div>
+            <div class="media-text">
+                <h3>Walking trail</h3>
+                <p>From Catalinas, you can take a trail to a more Norterhn and more isolated beach and spend a few hours before the tide comes in</p>
+            </div>
+        </div>
+
+    
+        <div class="media-row">
+            <div class="media-thumbnail" onclick="openLightbox('../assets/lascatalinas/IMG_1452.jpg', 'img')">
+                <img src="../assets/lascatalinas/IMG_1452.jpg" alt="Sunset">
+            </div>
+            <div class="media-text">
+                <h3>North Beach</h3>
+                <p>Beautiful sand and open space to the north</p>
+            </div>
+        </div>
+
+      
+    <div id="lightbox" class="lightbox" onclick="this.classList.remove('active')">
+        <div id="lb-content"></div>
+    </div>
+
+    <script>
+        function openLightbox(src, type) {
+            const lb = document.getElementById('lightbox');
+            const cont = document.getElementById('lb-content');
+            lb.classList.add('active');
+            cont.innerHTML = type === 'img' ? 
+                `<img src="${src}">` : 
+                `<video src="${src}" controls autoplay style="width:800px"></video>`;
+        }
+    </script>
+</body>
+</html>
+

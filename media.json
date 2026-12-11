@@ -1,0 +1,50 @@
+{
+  "flamingo": {
+    "title": "Playa Flamingo",
+    "description": "The Jewel of the Gold Coast. Known for its white sand and upscale marina, it is the premier spot for sunset sails and world-class sportfishing.",
+    "headerImage": "../assets/flamingo/header.jpg",
+    "gallery": [
+      {"file": "Sunset1.png", "type": "image"},
+      {"file": "IMG_2011.mov", "type": "video"}
+      {"file": "Sunset2.png", "type": "image"}
+      {"file": "IMG_2018.mov", "type": "video"},
+      
+    ]
+  },
+  "grande": {
+    "title": "Playa Grande",
+    "description": "A surfer's paradise and a vital nesting ground for Leatherback turtles. Part of Las Baulas National Park, it offers a quieter, nature-focused escape.",
+    "headerImage": "../assets/grande/header.jpg",
+    "gallery": [
+      {"file": "surf-break.jpg", "type": "image"},
+      {"file": "turtle-nesting.jpg", "type": "image"}
+    ]
+  },
+  "lafortuna": {
+    "title": "La Fortuna",
+    "description": "The adventure capital of Costa Rica, sitting at the base of the majestic Arenal Volcano. Famous for hot springs and rainforest canopy tours.",
+    "headerImage": "../assets/lafortuna/header.jpg",
+    "gallery": [
+      {"file": "volcano-view.jpg", "type": "image"},
+      {"file": "hot-springs.mp4", "type": "video"}
+    ]
+  },
+  "monteverde": {
+    "title": "Monteverde",
+    "description": "Walking through the clouds. This high-altitude forest is world-renowned for its biodiversity, hanging bridges, and rare Resplendent Quetzal birds.",
+    "headerImage": "../assets/monteverde/header.jpg",
+    "gallery": [
+      {"file": "cloud-forest.jpg", "type": "image"},
+      {"file": "zipline-action.mp4", "type": "video"}
+    ]
+  },
+  "sanjose": {
+    "title": "San José",
+    "description": "The vibrant heart of the country. Explore the National Theater, gold museums, and the bustling Central Market for an authentic Tico experience.",
+    "headerImage": "../assets/sanjose/header.jpg",
+    "gallery": [
+      {"file": "national-theater.jpg", "type": "image"},
+      {"file": "market-food.jpg", "type": "image"}
+    ]
+  }
+}
